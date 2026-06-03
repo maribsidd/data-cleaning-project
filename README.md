@@ -1,6 +1,5 @@
 # 📊 Data Cleaning & Visualization Project
 
-> **Internship Task** | Due: 08 Jun 2026  
 > Skills Demonstrated: Data Preprocessing · Pandas · Matplotlib · Seaborn · Data Storytelling
 
 ---
