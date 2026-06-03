@@ -111,6 +111,4 @@ That's it! All cleaned data and charts will appear in the `outputs/` folder.
 
 ## 👤 Author
 
-**[Your Name]**  
-Learning Intern  
-📅 June 2026
+**Marib**  
